@@ -1,0 +1,8 @@
+```pawn
+enum {
+  FC_FOOT_TYPE,
+  FC_SWIM_TYPE,
+  FC_CROUCH_TYPE,
+  FC_VEH_TYPE,
+  FC_AIM_TYPE
+};```
