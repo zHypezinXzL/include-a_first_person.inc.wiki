@@ -5,4 +5,4 @@ enum {
   FC_CROUCH_TYPE,
   FC_VEH_TYPE,
   FC_AIM_TYPE
-};```
+};
