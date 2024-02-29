@@ -5,8 +5,8 @@
 ```
 (
   Float: position // the new camera position
-  type // the [type](https://github.com/zHypezinXzL/include-a_first_person.inc/wiki/CAM-TYPES) of the camera that will be edited
-  mode // the [mode]() that the camera will be edited
+  type // the type of the camera that will be edited
+  mode // the mode that the camera will be edited
 );
 ```
 
