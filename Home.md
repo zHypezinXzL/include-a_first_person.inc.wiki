@@ -7,6 +7,7 @@
 
 **Functions:**
 
+ - [ResetAllPlayerCamPos](https://github.com/zHypezinXzL/include-a_first_person.inc/wiki/ResetAllPlayerCamPos)
  - [SetPlayerFirstPersonCamPosition](https://github.com/zHypezinXzL/include-a_first_person.inc/wiki/SetPlayerFirstPersonCamPosition)
  - [SetCameraFirstPerson](https://github.com/zHypezinXzL/include-a_first_person.inc/wiki/SetCameraFirstPerson)
  - [CancelCameraFirstPerson](https://github.com/zHypezinXzL/include-a_first_person.inc/wiki/CancelCameraFirstPerson)
